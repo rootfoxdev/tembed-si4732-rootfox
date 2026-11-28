@@ -1,0 +1,14 @@
+# Build output
+build/
+*.bin
+*.elf
+*.map
+
+# Editor / OS clutter
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Never commit secrets (this firmware keeps WiFi details in flash, not in code)
+secrets.h
+*.env
